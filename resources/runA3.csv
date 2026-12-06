@@ -1,0 +1,5 @@
+goal,x,y,yaw,reached,time_s,recoveries,result
+1,0.0,2.0,0.0,1,9.92,0,TaskResult.SUCCEEDED
+2,3.0,2.0,0.0,1,12.5,0,TaskResult.SUCCEEDED
+3,3.0,-1.0,0.0,1,17.7,0,TaskResult.SUCCEEDED
+4,0.0,-1.0,0.0,1,16.39,0,TaskResult.SUCCEEDED
